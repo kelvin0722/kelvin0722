@@ -13,15 +13,17 @@
 
 ---
 
-I'm a Senior Software Engineer and Tech Lead, and the CTO & Founding Engineer at **BillBuddys**. I work across mobile apps, backend systems and the product decisions that connect them.
+I'm a Senior Software Engineer and Tech Lead, and the CTO & Founding Engineer at **[BillBuddys](https://www.billbuddys.com/)**. I work across mobile apps, backend systems and the product decisions that connect them.
 
 I like taking a problem from “this should be easier” to something people can use. That might mean making shared payments simpler, polishing a small interaction, or building a tool that removes a repetitive task. The details matter to me: how a product feels, what happens when something fails, and whether it earns a place in someone's day.
 
 ## What I'm building
 
-### BillBuddys · Shared money, less friction
+### [BillBuddys](https://www.billbuddys.com/) · Shared money, less friction
 
 A fintech platform for group bill splitting and payment collection in Kenya. My work spans the mobile experience, backend architecture and M-Pesa integration.
+
+[Website](https://www.billbuddys.com/) · [Instagram](https://instagram.com/billbuddys) · [TikTok](https://tiktok.com/@billbuddys) · [Facebook](https://web.facebook.com/profile.php?id=61583960755548) · [X](https://x.com/billbuddys) · [LinkedIn](https://www.linkedin.com/company/nbt-technologies-ltd) · [WhatsApp](https://wa.me/254757444237)
 
 **React Native · Expo · TypeScript · Node.js · Fastify · tRPC · PostgreSQL · Redis · BullMQ**
 
