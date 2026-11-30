@@ -1,100 +1,77 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Waving developer animation" />
-
-  <h1>Hey there, I'm Kelvin Ngacha 👋</h1>
-
+  <h1>Kelvin Ngacha</h1>
+  <p><strong>Software engineer. Founder. Curious mind.</strong></p>
+  <p>Building useful products from Nairobi, Kenya.</p>
   <p>
-    <strong>Senior Software Engineer &amp; Tech Lead</strong><br />
-    Building fintech, mobile, and web products from Nairobi, Kenya.
+    <a href="https://www.linkedin.com/in/kelvin-ngacha-299a42ba/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://twitter.com/kelvinNgacha254/">X</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.youtube.com/@thek2podcast254">K² Podcast</a>
   </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/kelvin-ngacha-299a42ba/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
-    </a>
-    <a href="https://github.com/kelvin0722">
-      <img src="https://img.shields.io/badge/GitHub-kelvin0722-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile" />
-    </a>
-    <a href="https://twitter.com/kelvinNgacha254/">
-      <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Follow me on Twitter" />
-    </a>
-  </p>
-
-  <img src="https://komarev.com/ghpvc/?username=kelvin0722&style=flat-square&color=blue" alt="Profile views" />
 </div>
 
 ---
 
-## 👨🏾‍💻 About me
+I'm a Senior Software Engineer and Tech Lead, and the CTO & Founding Engineer at **BillBuddys**. I work across mobile apps, backend systems and the product decisions that connect them.
 
-I’m a Senior Software Engineer and Tech Lead focused on building reliable, user-centered products across fintech, mobile, and web platforms. I enjoy working across the full product lifecycle—from shaping ideas and designing systems to shipping production software and supporting users.
+I like taking a problem from “this should be easier” to something people can use. That might mean making shared payments simpler, polishing a small interaction, or building a tool that removes a repetitive task. The details matter to me: how a product feels, what happens when something fails, and whether it earns a place in someone's day.
 
-- 🚀 CTO and Founding Engineer at **BillBuddys**, a fintech platform for group bill splitting and payment collection.
-- 🧩 Experienced in frontend, backend, mobile development, databases, queues, and cloud infrastructure.
-- 💳 Passionate about digital payments, M-Pesa integrations, and practical technology for African markets.
-- 🛠️ I enjoy building scalable systems with strong user experiences and clear product value.
-- 📍 Based in Nairobi, Kenya.
-- 💬 Connect with me on [LinkedIn](https://www.linkedin.com/in/kelvin-ngacha-299a42ba/).
+## What I'm building
 
-## 🧰 Languages and tools
+### BillBuddys · Shared money, less friction
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,reactnative,typescript,javascript,nodejs,rust,ruby,python,redux,materialui,html,css,postgres,mysql,redis,aws,git" alt="React, React Native, TypeScript, JavaScript, Node.js, Rust, Ruby, Python, Redux, Material UI, HTML, CSS, PostgreSQL, MySQL, Redis, AWS, and Git" />
-</div>
+A fintech platform for group bill splitting and payment collection in Kenya. My work spans the mobile experience, backend architecture and M-Pesa integration.
 
-## 🌟 Featured work
+**React Native · Expo · TypeScript · Node.js · Fastify · tRPC · PostgreSQL · Redis · BullMQ**
 
-### BillBuddys
+### [GrammarMe](https://github.com/kelvin0722/GrammarMe) · Stay where you're writing
 
-A mobile-first fintech platform for group bill splitting and payment collection in Kenya.
+A native macOS writing assistant that uses AI to improve selected text inside the app you're already using. Built around a simple idea: improve the writing while preserving the person's meaning and voice.
 
-- **Role:** CTO and Founding Engineer
-- **Mobile:** React Native, Expo, Zustand
-- **Backend:** Node.js, Fastify, tRPC
-- **Data:** PostgreSQL, Drizzle ORM
-- **Infrastructure:** Redis, BullMQ
-- **Payments:** M-Pesa Daraja integration
+**Swift · SwiftUI · macOS Services · OpenAI API**
 
-The platform supports group bills, fundraising, QR-code invitations, anonymous contributors, SMS notifications, and payment-processing queues.
+### AI Studio · Making room for the creative work
 
-## 🚀 Recent GitHub activity
+I'm building a local-first, agent-operated content workflow around K² Podcast: research, conversation guides, source-timed edits, reels and quality checks. It's a practical exploration of how AI can help with production while keeping editorial judgment with people.
 
-- **[GrammarMe](https://github.com/kelvin0722/GrammarMe)** — Swift project with recent development on `main`.
-- **[WeatherForecast](https://github.com/kelvin0722/WeatherForecast)** — Swift weather application project.
-- **[knit-collections-service](https://github.com/kelvin0722/knit-collections-service)** — TypeScript service project.
-- **[github_prs](https://github.com/kelvin0722/github_prs)** — Rust tool for notifying when pull requests are ready for review.
-- **[myshop](https://github.com/kelvin0722/myshop)** — Next.js and Tailwind CSS e-commerce prototype.
+## Beyond the code
 
-See my [full GitHub activity](https://github.com/kelvin0722?tab=activity) and [repositories](https://github.com/kelvin0722?tab=repositories).
+I co-host **[K² Podcast](https://www.youtube.com/@thek2podcast254)** with Ken.
 
-## 📜 Certifications
+**Tech. Life. Banter.** Conversations about technology, culture, philosophy, relationships and the questions that come with being human, in English, Kiswahili and Sheng.
+
+My curiosity extends to Stoicism, psychology and philosophy. I enjoy questioning assumptions, understanding why people think the way they do, and leaving room to change my own mind. There should be room for humour in all of that, too.
+
+[YouTube](https://www.youtube.com/@thek2podcast254) · [Instagram](https://www.instagram.com/thek2podcast254/) · [TikTok](https://www.tiktok.com/@thek2podcast254)
+
+## Where I'm headed
+
+I'm working toward building enduring products and businesses, with a focus on practical problems in African markets. Fintech, useful AI tools and creative workflows are where much of my attention goes today.
+
+I want to keep growing as an engineer and a founder: making sound technical decisions, developing better product judgment, and turning ideas into things that work in everyday life.
+
+## Tools I work with
+
+| Area | Tools |
+| --- | --- |
+| Mobile & web | React Native, Expo, React, Next.js, TypeScript |
+| Backend & data | Node.js, Fastify, tRPC, PostgreSQL, Drizzle ORM |
+| Infrastructure & payments | Redis, BullMQ, AWS, M-Pesa Daraja |
+| Native apps & automation | Swift, SwiftUI, Python, Rust |
+
+A small developer tool I've also worked on: **[github_prs](https://github.com/kelvin0722/github_prs)**, a Rust project for macOS notifications when pull requests are ready for review.
+
+<details>
+<summary>Certifications</summary>
 
 - GraphQL Essential Training — LinkedIn
 - React Certification — HackerRank
 - Application Security Analyst — IBM
 - Application Security Specialist with IBM Security AppScan — IBM
 
-## 🌍 Languages
-
-- English
-- Swahili
-
-## 📊 GitHub stats
-
-<div align="center">
-  <a href="https://github.com/kelvin0722">Overview</a>
-  ·
-  <a href="https://github.com/kelvin0722?tab=repositories">Repositories</a>
-  ·
-  <a href="https://github.com/kelvin0722?tab=stars">Stars</a>
-  ·
-  <a href="https://github.com/kelvin0722?tab=followers">Followers</a>
-  ·
-  <a href="https://github.com/kelvin0722?tab=activity">Activity</a>
-</div>
+</details>
 
 ---
 
-<div align="center">
-  <i>Thanks for stopping by — feel free to connect or collaborate!</i>
-</div>
+If you're building something useful in fintech, AI or developer tools, [let's connect](https://www.linkedin.com/in/kelvin-ngacha-299a42ba/).
